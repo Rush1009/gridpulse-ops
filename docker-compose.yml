@@ -1,0 +1,9 @@
+services:
+  gridpulse:
+    build: .
+    ports:
+      - "8501:8501"
+    volumes:
+      - gridpulse_data:/app/data
+volumes:
+  gridpulse_data:
